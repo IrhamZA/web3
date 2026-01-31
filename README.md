@@ -1,4 +1,4 @@
-# Web3 Student Dashboard (Assignment Question 2)
+# Web3 Dashboard
 
 This project is a React Router 7 application verifying full-stack and blockchain integration skills.
 
