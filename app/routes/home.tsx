@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import { Link } from "react-router";
 import type { Route } from "./+types/home";
 import { AuroraBackground } from "../components/reactbits/AuroraBackground";
 
@@ -54,12 +55,19 @@ export default function Home() {
       <div className="relative z-10 w-full max-w-5xl mx-auto px-4 sm:px-6 py-6 sm:py-10 font-sans">
         {/* Header */}
         <header className="flex items-center justify-between mb-8 sm:mb-12">
+
+
           <div className="flex items-center gap-2 sm:gap-3">
             <h1 className="text-xl sm:text-2xl font-bold tracking-tight text-white">
               <span className="text-white inline-block">
                 WEB3
               </span>
             </h1>
+            <nav className="ml-6 hidden sm:block">
+              <Link to="/contract" className="text-sm font-medium text-slate-300 hover:text-white transition-colors">
+                Smart Contract
+              </Link>
+            </nav>
           </div>
 
           <div className="flex items-center gap-2 px-2.5 sm:px-3 py-2 rounded-full bg-slate-900/50 border border-slate-800 backdrop-blur-md">
